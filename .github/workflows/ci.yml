@@ -1,0 +1,28 @@
+name: Checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check publication contents
+        run: python3 tools/check_publication.py
+      - name: Storage and generation lifecycle
+        run: sh tests/run_story_lifecycle_checks.sh
+      - name: API request and response handling
+        run: sh tests/run_story_response_checks.sh
+      - name: Background transport
+        run: sh tests/run_story_transport_checks.sh
+      - name: Complete transcription
+        run: sh tests/run_story_transcription_checks.sh
+      - name: Build for iOS Simulator
+        run: >-
+          xcodebuild -project PlayFairytale.xcodeproj -scheme PlayFairytale
+          -destination 'generic/platform=iOS Simulator'
+          -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+

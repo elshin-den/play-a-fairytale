@@ -1,0 +1,338 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100000000000000000001 /* PlayFairytaleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000001 /* PlayFairytaleApp.swift */; };
+		A0010000000000000000000E /* StoryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000E /* StoryModels.swift */; };
+		A0010000000000000000000F /* OpenAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000F /* OpenAIService.swift */; };
+		A00100000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000006 /* Assets.xcassets */; };
+		A00100000000000000000007 /* PlayFairytaleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000009 /* PlayFairytaleUITests.swift */; };
+		A00100000000000000000010 /* StoryAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000010 /* StoryAudio.swift */; };
+		A00100000000000000000011 /* StoryPhotos.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000011 /* StoryPhotos.swift */; };
+		A00100000000000000000012 /* StoryGeneration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000012 /* StoryGeneration.swift */; };
+		A00100000000000000000013 /* StoryBackgroundTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000013 /* StoryBackgroundTransport.swift */; };
+		A00100000000000000000014 /* StoryTranscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000014 /* StoryTranscription.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00A00000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00700000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00400000000000000000001;
+			remoteInfo = PlayFairytale;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00200000000000000000001 /* PlayFairytaleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayFairytaleApp.swift; sourceTree = "<group>"; };
+		A0020000000000000000000E /* StoryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryModels.swift; sourceTree = "<group>"; };
+		A0020000000000000000000F /* OpenAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIService.swift; sourceTree = "<group>"; };
+		A00200000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00200000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00200000000000000000008 /* PlayFairytale.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PlayFairytale.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00200000000000000000009 /* PlayFairytaleUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayFairytaleUITests.swift; sourceTree = "<group>"; };
+		A0020000000000000000000A /* PlayFairytaleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PlayFairytaleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00200000000000000000010 /* StoryAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryAudio.swift; sourceTree = "<group>"; };
+		A00200000000000000000011 /* StoryPhotos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryPhotos.swift; sourceTree = "<group>"; };
+		A00200000000000000000012 /* StoryGeneration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryGeneration.swift; sourceTree = "<group>"; };
+		A00200000000000000000013 /* StoryBackgroundTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryBackgroundTransport.swift; sourceTree = "<group>"; };
+		A00200000000000000000014 /* StoryTranscription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryTranscription.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		A00300000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00300000000000000000002 /* PlayFairytale */,
+				A00300000000000000000004 /* PlayFairytaleUITests */,
+				A00300000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00300000000000000000002 /* PlayFairytale */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000001 /* PlayFairytaleApp.swift */,
+				A0020000000000000000000E /* StoryModels.swift */,
+				A0020000000000000000000F /* OpenAIService.swift */,
+				A00200000000000000000014 /* StoryTranscription.swift */,
+				A00200000000000000000013 /* StoryBackgroundTransport.swift */,
+				A00200000000000000000012 /* StoryGeneration.swift */,
+				A00200000000000000000011 /* StoryPhotos.swift */,
+				A00200000000000000000010 /* StoryAudio.swift */,
+				A00200000000000000000006 /* Assets.xcassets */,
+				A00200000000000000000007 /* Info.plist */,
+			);
+			path = PlayFairytale;
+			sourceTree = "<group>";
+		};
+		A00300000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000008 /* PlayFairytale.app */,
+				A0020000000000000000000A /* PlayFairytaleUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00300000000000000000004 /* PlayFairytaleUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000009 /* PlayFairytaleUITests.swift */,
+			);
+			path = PlayFairytaleUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00400000000000000000001 /* PlayFairytale */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00900000000000000000002 /* Build configuration list for PBXNativeTarget "PlayFairytale" */;
+			buildPhases = (
+				A00500000000000000000001 /* Sources */,
+				A00600000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PlayFairytale;
+			productName = PlayFairytale;
+			productReference = A00200000000000000000008 /* PlayFairytale.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00400000000000000000002 /* PlayFairytaleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00900000000000000000003 /* Build configuration list for PBXNativeTarget "PlayFairytaleUITests" */;
+			buildPhases = (
+				A00500000000000000000002 /* Sources */,
+				A00600000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A00B00000000000000000001 /* PBXTargetDependency */,
+			);
+			name = PlayFairytaleUITests;
+			productName = PlayFairytaleUITests;
+			productReference = A0020000000000000000000A /* PlayFairytaleUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00700000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A00400000000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					A00400000000000000000002 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = A00400000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A00900000000000000000001 /* Build configuration list for PBXProject "PlayFairytale" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = A00300000000000000000001;
+			productRefGroup = A00300000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00400000000000000000001 /* PlayFairytale */,
+				A00400000000000000000002 /* PlayFairytaleUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00600000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00600000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00500000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000001 /* PlayFairytaleApp.swift in Sources */,
+				A0010000000000000000000E /* StoryModels.swift in Sources */,
+				A0010000000000000000000F /* OpenAIService.swift in Sources */,
+				A00100000000000000000014 /* StoryTranscription.swift in Sources */,
+				A00100000000000000000013 /* StoryBackgroundTransport.swift in Sources */,
+				A00100000000000000000012 /* StoryGeneration.swift in Sources */,
+				A00100000000000000000011 /* StoryPhotos.swift in Sources */,
+				A00100000000000000000010 /* StoryAudio.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00500000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000007 /* PlayFairytaleUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A00B00000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00400000000000000000001 /* PlayFairytale */;
+			targetProxy = A00A00000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00800000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00800000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00800000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PlayFairytale/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.playfairytale;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00800000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PlayFairytale/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.playfairytale;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A00800000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.playfairytale.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PlayFairytale;
+			};
+			name = Debug;
+		};
+		A00800000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.playfairytale.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PlayFairytale;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00900000000000000000001 /* Build configuration list for PBXProject "PlayFairytale" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00800000000000000000001 /* Debug */,
+				A00800000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00900000000000000000002 /* Build configuration list for PBXNativeTarget "PlayFairytale" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00800000000000000000003 /* Debug */,
+				A00800000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00900000000000000000003 /* Build configuration list for PBXNativeTarget "PlayFairytaleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00800000000000000000005 /* Debug */,
+				A00800000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00700000000000000000001 /* Project object */;
+}

@@ -1,0 +1,34 @@
+# Local builds and Xcode preferences
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcresult/
+*.app/
+*.ipa
+*.dSYM/
+
+# Credentials, signing and local configuration
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.mobileprovision
+*.cer
+*.key
+*.pem
+*.xcconfig.local
+
+# Runtime data and diagnostics
+state.json
+stories.json
+Transfers/
+RemoteResponses/
+VoiceAnswers/
+Photos/
+*.m4a
+*.log
+__pycache__/
+
